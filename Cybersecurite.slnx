@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="csl/csl.csproj" />
+  <Project Path="Cybersecurite/Cybersecurite.csproj" />
+  <Project Path="form/form.csproj" />
+</Solution>
